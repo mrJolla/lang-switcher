@@ -43,3 +43,4 @@ venv/
 
 # --- Promo (Remotion video) ---
 node_modules/
+.bundle/
